@@ -1,0 +1,28 @@
+{
+  "name": "mchd-3-advanced-js",
+  "version": "1.0.0",
+  "description": "1. Розберемо:",
+  "main": "index.js",
+  "scripts": {
+    "minifyCSS": "npx postcss src/css/styles.css > src/css/styles.min.css"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Olexiy-repin/MCHD-3-Advanced-JS.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Olexiy-repin/MCHD-3-Advanced-JS/issues"
+  },
+  "homepage": "https://github.com/Olexiy-repin/MCHD-3-Advanced-JS#readme",
+  "devDependencies": {
+    "postcss": "^8.5.8",
+    "postcss-cli": "^11.0.1"
+  },
+  "dependencies": {
+    "cssnano": "^7.1.3"
+  }
+}
