@@ -1,1 +1,1 @@
-# MCHD-3-Advanced-JS
+# MCHD-3-ADVANCED-JS
